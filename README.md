@@ -1,3 +1,6 @@
+
+<img width="1258" height="645" alt="winpack" src="https://github.com/user-attachments/assets/ce256184-4662-43e2-84e3-bb47ec639181" />
+
 # Rsv WinPack
 
 Instala todas tus aplicaciones de Windows en un solo lugar. Marcas las que quieres, pulsas **Instalar Seleccionados** y Rsv WinPack se encarga del resto usando [winget](https://learn.microsoft.com/windows/package-manager/), el gestor de paquetes oficial de Microsoft.
