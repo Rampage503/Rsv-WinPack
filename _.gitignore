@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller (el .exe se publica en Releases, no en el repo)
+build/
+dist/
+*.spec
+*.exe
+
+# Archivos personales / generados por la app
+catalogo_usuario.json
+error.log
+
+# Editor
+.vscode/
+.idea/
